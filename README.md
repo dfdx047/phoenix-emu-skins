@@ -1,22 +1,27 @@
-# Phoenix Emu - Skins
+<h1 align="center">Phoenix Emu Skins</h1>
 
-Skins de controles da comunidade para o [Phoenix Emu](https://github.com/dfdx047/PhoenixEmu).
-Community controller skins for Phoenix Emu.
+<p align="center">
+  <b>Community controller skins for <a href="https://github.com/dfdx047/PhoenixEmu">Phoenix Emu</a>.</b>
+</p>
 
-No app: **Controles > Baixar skins** / In the app: **Controls > Download skins**.
+<p align="center">
+  English · <a href="README.pt-BR.md">Português (Brasil)</a>
+</p>
 
-## Formato / Format
+In the app: **Controls > Download skins**.
 
-Um `.zip` (ate 6 MB, ate 16 arquivos, sem pastas) com:
+## Format
+
+A `.zip` (up to 6 MB, up to 16 files, no folders) containing:
 
 - `skin.json`
-- imagens `.png` com fundo transparente (ate 1024 x 1024 px)
+- `.png` images with a transparent background (up to 1024 x 1024 px)
 
 ```json
 {
-  "id": "meu_pack",
-  "nome": "Meu Pack",
-  "autor": "seu_nome",
+  "id": "my_pack",
+  "nome": "My Pack",
+  "autor": "your_name",
   "versao": 1,
   "cor_rotulo": "#FFFFFF",
   "rotulos": true,
@@ -28,17 +33,17 @@ Um `.zip` (ate 6 MB, ate 16 arquivos, sem pastas) com:
 }
 ```
 
-- `id`: minusculas, numeros e `_`, de 3 a 40 caracteres, igual ao nome do zip.
-- `botao` (quadrado, botoes redondos), `pilula` (retangulo arredondado, Start/Select) e `dpad` (quadrado). Chave que faltar usa o desenho da skin Moderna.
-- `pressionado` e opcional.
+- `id`: lowercase letters, numbers and `_`, 3 to 40 characters, same as the zip file name.
+- `botao` (square image, round buttons), `pilula` (rounded rectangle, Start/Select) and `dpad` (square image). Any missing key falls back to the built-in Modern skin drawing.
+- `pressionado` (pressed state) is optional.
+- The JSON keys are in Portuguese on purpose, to match the app.
 
-## Como contribuir / How to contribute
+## How to contribute
 
-1. Faca um fork deste repositorio.
-2. Coloque seu zip em `skins/<id>.zip`.
-3. Adicione uma entrada em `index.json` (`id`, `nome`, `autor`, `versao`, `descricao`, `zip`).
-4. Rode `python3 tools/validar.py` - tem que terminar com `TUDO OK`.
-5. Abra um Pull Request. Para atualizar uma skin sua, aumente o numero de `versao`.
+1. Fork this repository.
+2. Put your zip in `skins/<id>.zip`.
+3. Add an entry to `index.json` (`id`, `nome`, `autor`, `versao`, `descricao`, `zip`).
+4. Run `python3 tools/validar.py` - it must end with `TUDO OK`.
+5. Open a Pull Request. To update one of your skins, increase its `versao`.
 
-Envie apenas arte que voce criou ou tem permissao para compartilhar.
-Do not submit artwork you do not own or have permission to share.
+Only submit artwork you created or have permission to share.
