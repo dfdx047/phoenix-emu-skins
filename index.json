@@ -8,6 +8,22 @@
       "versao": 1,
       "descricao": "Skin de exemplo em roxo e ciano.",
       "zip": "skins/teste_neon.zip"
+    },
+    {
+      "id": "snes_us",
+      "nome": "SNES (US)",
+      "autor": "Phoenix",
+      "versao": 1,
+      "descricao": "Botões lavanda e Select/Start cinza, no estilo do controle americano.",
+      "zip": "skins/snes_us.zip"
+    },
+    {
+      "id": "nes_us",
+      "nome": "NES (US)",
+      "autor": "Phoenix",
+      "versao": 1,
+      "descricao": "Botões vermelhos, Select/Start e cruz pretos, no estilo do controle americano.",
+      "zip": "skins/nes_us.zip"
     }
   ]
 }
