@@ -1,0 +1,13 @@
+{
+  "versao": 1,
+  "skins": [
+    {
+      "id": "teste_neon",
+      "nome": "Neon (teste)",
+      "autor": "Phoenix",
+      "versao": 1,
+      "descricao": "Skin de exemplo em roxo e ciano.",
+      "zip": "skins/teste_neon.zip"
+    }
+  ]
+}
