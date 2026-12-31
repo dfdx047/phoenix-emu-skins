@@ -47,3 +47,9 @@ Um `.zip` (até 6 MB, até 16 arquivos, sem pastas) com:
 5. Abra um Pull Request. Para atualizar uma skin sua, aumente o número de `versao`.
 
 Envie apenas arte que você criou ou tem permissão para compartilhar.
+
+## Como dar crédito e Licença
+
+- Os scripts em [`tools/`](tools/) são licenciados sob **MIT** ([`tools/LICENSE`](tools/LICENSE)).
+- As skins criadas por **DFD (dfdx047)** (`nes_us.zip`, `snes_us.zip`, `teste_neon.zip`) são licenciadas sob **CC-BY-4.0** ([`skins/LICENSE`](skins/LICENSE)).
+- Ao reutilizar ou adaptar, mantenha o [NOTICE](NOTICE) e dê crédito a **DFD (dfdx047)** ([https://github.com/dfdx047/phoenix-emu-skins](https://github.com/dfdx047/phoenix-emu-skins)). Skins enviadas por terceiros mantêm os créditos e direitos de seus respectivos autores.

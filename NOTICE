@@ -1,0 +1,12 @@
+phoenix-emu-skins
+Copyright (c) 2026 DFD (dfdx047)
+Repository: https://github.com/dfdx047/phoenix-emu-skins
+
+Licensing Scope:
+- Scripts in `tools/` (e.g., `tools/validar.py`) are authored by DFD (dfdx047)
+  and licensed under the MIT License (see `tools/LICENSE`).
+- The initial skins authored by DFD (dfdx047) in `skins/`
+  (`nes_us.zip`, `snes_us.zip`, `teste_neon.zip`) are licensed under Creative
+  Commons Attribution 4.0 International (CC-BY-4.0; see `skins/LICENSE`).
+- Any skins contributed in the future by third parties remain under their
+  respective authors' copyright and license.
