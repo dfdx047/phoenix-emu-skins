@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Valida index.json e os zips com as mesmas regras do app."""
 import json, re, struct, sys, zipfile
 from pathlib import Path
